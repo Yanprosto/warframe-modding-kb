@@ -107,3 +107,49 @@ FINGER1..15, LEG1..5, SHOULDERARMOUR, LEG2ARMOUR, VENT*, …).
 > выбирает полнокадровый шлем/делюкс вместо базового тела (напр. Protea→`HAT` вместо
 > `GRENADE`, Gauss→пропущен `TWIST1B`). Для точности конкретного фрейма — смотреть
 > его `*Body_skel.glb` напрямую (`build_skeleton_canonical.mjs`).
+
+## Точный реплей калибровки GrnAmphis (итог)
+
+Скрипт `scripts/replay_calibration.mjs` попытался воспроизвести нативную
+калибровку `GrnAmphis` на GaussDeluxeII (`LocalPosition [0.17,-0.05,0.07]`,
+`LocalRotation [-0.078204,-0.057913,-0.176567,0.979466]`, кость `ATT_R1_LEG2ARMOUR`)
+из разницы позиций костей между базовым Gauss и GaussDeluxeII.
+
+**Результат — скелет НЕ воспроизводит fitment:**
+
+| Кость | base vs deluxe (FK) |
+|---|---|
+| `ATT_R1_LEG2ARMOUR` | Δ = **0.0000 м** (идентична) |
+| `ATT_L1_LEG2ARMOUR` | Δ = 0.0000 м |
+| `ATT_R1_SHOULDERARMOUR` | Δ = 0.0000 м |
+| все `GAME_*` кости | Δ ≤ 0.001 м |
+
+Весь скелет **идентичен** между скинами одного фрейма (base = deluxe = prime).
+Значит `[0.17,-0.05,0.07]` кодирует **разницу меш-геометрии**, а не костей.
+
+**Габариты мешей** (`scripts/glb_bounds.mjs`, `data/body-mesh-dimensions.json`,
+334 тела):
+
+| Тело Gauss | size (X×Y×Z, м) |
+|---|---|
+| `SapientBody` (base) | 1.275 × 1.704 × **0.459** |
+| `GaussDeluxeIIBody` | 1.270 × 1.700 × **0.513** (глубже на **5.4 см**) |
+| `GaussDeluxeBody` | 1.317 × 1.723 × 0.498 |
+| `GaussPrimeBody` | 1.275 × 1.694 × 0.481 |
+
+### Итоговая модель placement (важно)
+
+```
+итог = ATT_*-кость (пер-ФРЕЙМ)  ×  OverrideTable-fitment (пер-МЕШ/скин)
+```
+
+- **Скелет** (`ATT_*`): пер-фреймовый (Wisp ≠ Gauss), но **одинаковый** у скинов
+  одного фрейма (base = deluxe = prime).
+- **OverrideTable** (`armor-fitments.json`): пер-мешевый (`LocalPosition/Rotation/
+  MeshScale`), кодирует форму конкретного тела (делюкс глубже/шире).
+- Поэтому калибровку `[0.17,-0.05,0.07]` нельзя «вывести из скелета» — она живёт в
+  OverrideTable и связана с **габаритами меша**, а не с позициями костей.
+
+Это закрывает вопрос «скелет vs fitment»: скелет даёт cross-frame посадку,
+OverrideTable — cross-skin посадку. Оба источника теперь авторитетны
+(`skeleton-hierarchy.json` + `armor-fitments.json` + `body-mesh-dimensions.json`).
