@@ -57,6 +57,16 @@ FINGER1..15, LEG1..5, SHOULDERARMOUR, LEG2ARMOUR, VENT*, …).
 (и наоборот). Правило из KB (GrnAmphis): offset `X/Y` общие, `Z` и `rotX/rotY`
 зеркальны. Скелет даёт точные значения для проверки/генерации.
 
+**Точная формула зеркала fitment** (проверена на GrnAmphis R/L):
+- позиция `[x,y,z]` → `[x,y,-z]` (зеркалится только Z);
+- поворот (кватернион `[x,y,z,w]`) → `[-x,-y,z,w]` (зеркалятся X,Y).
+
+**Реализовано в менеджере** (`studio/server.cjs`): флаг `ENABLE_FITMENT_MIRROR`
+в Lua + `mirrorPos/mirrorRot/mirrorCarrier/side` в endpoint `/api/extras/fitments`.
+При несовпадении стороны deco (`fit.side`) и стороны кости (`_L1_`/`_R1_`) fitment
+зеркалится (pos + rot + carrier). Это чинит «левую на правой» — броня перестаёт
+висеть в воздухе с чужой поправкой.
+
 ## Данные
 
 - `data/bone-world-wisp.json` — мировые позиции 86 костей Wisp.
