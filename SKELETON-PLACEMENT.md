@@ -61,4 +61,49 @@ FINGER1..15, LEG1..5, SHOULDERARMOUR, LEG2ARMOUR, VENT*, …).
 
 - `data/bone-world-wisp.json` — мировые позиции 86 костей Wisp.
 - `data/bone-world-gaussdeluxeII.json` — мировые позиции 104 костей GaussDeluxeII.
-- `data/frame-specific-bones.json` — каталог доп. костей по фреймам.
+- `data/frame-specific-bones.json` — каталог доп. костей по фреймам (7 проверенных).
+- `data/frame-specific-bones-full.json` — полный каталог по 65 codename (best-effort, см. ниже).
+
+## Сверка fitment-scale (priority 2)
+
+Скрипт `scripts/fitment_crosscheck.mjs`: сравнение `scale` в `armor-fitments.json`
+(180 920 записей) против авторитетных высот тел (reference).
+
+**Результат:** `scale` ≈ **1.0** для всех базовых тел независимо от роста
+(корреляция «высота ↔ медианный scale» = **0.003**).
+
+| Что это значит |
+|---|
+| `scale` **НЕ** кодирует подгонку под размер тела. |
+| `scale = 0.08` / `0.00` — маркер **скрытого** deco (как `SetMeshScale(0)`). |
+| Реальная подгонка — в `OverrideTable.pos/rot` **и** в пер-фреймовых `ATT_*` костях (см. выше), а не в `scale`. |
+
+**Вывод (связка priority 3 + 2):** fitment = пер-фреймовые `ATT_*` кости +
+`OverrideTable.pos/rot` (почти identity), при `scale ≈ 1.0`. Это объясняет, почему
+«белый предмет = нет тинта» и «фулл-сет без материала» ведут себя так: геометрия и
+посадка уже в скелете, а `scale` почти всегда нативный.
+
+## Полный каталог фрейм-костей (priority 1)
+
+`scripts/build_full_frame_catalog.mjs` экспортировал все 65 codename из U44-кэша
+(`Warframe-Exporter`) и собрал `data/frame-specific-bones-full.json`.
+
+**Заметные фрейм-специфичные кости (базовое тело):**
+
+| Фрейм | Codename | Доп. кости |
+|---|---|---|
+| Chroma | Dragon | `GAME_L1/R1_WING` |
+| Nezha | Nezha | `GAME_C1_HOOP` |
+| Grendel | Devourer | `GAME_C1_BELLY1` |
+| Gauss | Sapient | `ATT_L1/R1_VENT*` ×8 (+`TWIST1B` ×2) |
+| Voruna | Lycath | `*FENRUS/MEZZIK/SHYUR/VONELL*` (62 — 4 волчьи головы) |
+| Qorvex | Brutalist | `*PLATE*`/`*BITS*` (224) |
+| Xaku | BrokenWarframe | `*ARMOR` (25) |
+| Lavos | Alchemist | `TUBEA/TUBEB ATTCH` (12) |
+| Protea | Odalisk | `GAME_L1/R1_GRENADE1..5`, `HATCH1` (12) |
+| Equinox | Anima | без доп. (86) |
+
+> ⚠️ Best-effort: детект «базового тела» по «минимум отсутствующих костей» иногда
+> выбирает полнокадровый шлем/делюкс вместо базового тела (напр. Protea→`HAT` вместо
+> `GRENADE`, Gauss→пропущен `TWIST1B`). Для точности конкретного фрейма — смотреть
+> его `*Body_skel.glb` напрямую (`build_skeleton_canonical.mjs`).
