@@ -1,0 +1,13 @@
+{
+  "universalBoneCount": 86,
+  "note": "Frame-specific bones on the BASE body skeleton, beyond the universal 86. Source: Warframe-Exporter GLB from U44 client cache.",
+  "frames": {
+    "Wisp":      { "codename": "Wisp",       "extra": [] },
+    "Excalibur": { "codename": "Excalibur",  "extra": [] },
+    "Rhino":     { "codename": "Rhino",      "extra": [] },
+    "Chroma":    { "codename": "Dragon",     "extra": ["GAME_L1_WING", "GAME_R1_WING"] },
+    "Nezha":     { "codename": "Nezha",      "extra": ["GAME_C1_HOOP"] },
+    "Protea":    { "codename": "Odalisk",    "extra": ["GAME_L1_GRENADE1","GAME_L1_GRENADE2","GAME_L1_GRENADE3","GAME_L1_GRENADE4","GAME_L1_GRENADE5","GAME_R1_GRENADE1","GAME_R1_GRENADE2","GAME_R1_GRENADE3","GAME_R1_GRENADE4","GAME_R1_GRENADE5","GAME_L1_HATCH1","GAME_R1_HATCH1"] },
+    "Gauss":     { "codename": "Sapient",     "extra": ["GAME_L1_TWIST1B","GAME_R1_TWIST1B","ATT_L1_VENTARM1","ATT_L1_VENTARM2","ATT_R1_VENTARM1","ATT_R1_VENTARM2","ATT_L1_VENTLEG1","ATT_L1_VENTLEG2","ATT_R1_VENTLEG1","ATT_R1_VENTLEG2"] }
+  }
+}

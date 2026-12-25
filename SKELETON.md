@@ -74,6 +74,29 @@ KB-список «Группы костей» был приблизительн�
 
 Полный актуальный список — `data/skeleton-hierarchy.json` (86 костей).
 
+## Фрейм-специфичные кости (базовое тело)
+
+Экспорт + сравнение 7 фреймов дало каталог доп. костей сверх универсальных 86
+(данные: `data/frame-specific-bones.json`):
+
+| Фрейм | Codename | Доп. костей | Имена |
+|---|---|---|---|
+| Wisp / Excalibur / Rhino | — | **0** | — |
+| Chroma | Dragon | 2 | `GAME_L1_WING`, `GAME_R1_WING` |
+| Nezha | Nezha | 1 | `GAME_C1_HOOP` |
+| Protea | Odalisk | 12 | `GAME_L1/R1_GRENADE1..5`, `GAME_L1/R1_HATCH1` |
+| Gauss | Sapient | 10 | `GAME_L1/R1_TWIST1B`, `ATT_L1/R1_VENTARM1/2`, `ATT_L1/R1_VENTLEG1/2` |
+
+**Уточнения к KB п.4:**
+- `GAME_C1_HOOP` (Нежа) и `GAME_*_GRENADE*` (Протея) — **подтверждены**.
+- `ATT_*_VENT*` (Gauss) — не «13», а **8** (4 arm + 4 leg) + 2 `TWIST1B`.
+- `GAME_C1_CHEST`/`CHEST1` — **нет даже у Rhino** (массивный фрейм, но 86 костей);
+  вероятно, это кости другого контекста (Operator) или устаревшие данные.
+
+**Особые отдельные скелеты** (не базовое тело, а альтер-формы/деко — при
+аттаче НЕ к универсальному ригу): Titania Archwing (141 кость), Butterfly (4),
+Protea TurretGun (20) / Dispensary (8) и т.п.
+
 ## Как расширить на все фреймы
 
 Экспорт одного фрейма занимает <1 с. Для всех фреймов — цикл по
