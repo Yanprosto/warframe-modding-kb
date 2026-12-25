@@ -76,6 +76,12 @@ Gauss body bounds (см): X `-63.76..63.76`, Y `1.84..170.37`, Z `-33.31..21.85`
 R — всегда-включённый базовый, G/B/A — частичные акценты. Это авторитетное
 подтверждение раскладки каналов, которую раньше выводили эмпирически.
 
+Поканальная статистика по всем фреймам — `data/tint-masks.json` (**41 фрейм**;
+формат `{Frame: {<маска>.png: {size, R/G/B/A nonzero-доля, full_channels}}}`).
+У части новых фреймов (Caliban, Citrine, Dagath, Dante, Gyre, Kullervo, Lavos,
+Qorvex, Sevagoth, Styanax, Voruna, Yareli и др.) масок с именем `*TintMask_d`
+нет — там другая раскладка текстур («Specular/Roughness/Diffuse»).
+
 ## 5. Маппинг codename ↔ display-name
 
 Reference-имя файла ≠ внутреннее имя меша в клиенте:
@@ -89,9 +95,17 @@ Reference-имя файла ≠ внутреннее имя меша в клие
 
 (полная таблица suit→меш уже в `studio/warframe-base-meshes.json`)
 
+Data-derived индекс **codename → suits + базовые меши** (без догадок о
+display-name) собран из `warframe-base-meshes.json` → `data/codename-index.json`
+(**65 codename**: `Sapient`, `Medusa`, `Anima`, `Antimatter`, `Gunslinger`,
+`Berserker`, `Decree`, `Dragon`, `Faerie`, `Necromancer`, `MonkeyKing`,
+`Stalactis`, `Devourer`, `Quill`, `Odalisk`, `Shield`, `Tengu`, `Lycath`,
+`Wraithe`, `Brutalist`, `Hoplite`, `Mummy`, `Priest`, …).
+
 ## 6. Габариты по фреймам
 
-Сводный результат батч-парсинга — `data/frame-dimensions.json`.
+Сводный результат батч-парсинга — `data/frame-dimensions.json` (**67 фреймов**:
+все доступные из Content Files and Examples, включая `Cyte09`, `SiriusOrion`).
 Формат: `{ "Frame": { "FrameBody": {center,size_cm,size_m,vertices}, ... } }`.
 
 Пример (Gauss):
@@ -120,8 +134,11 @@ Reference-имя файла ≠ внутреннее имя меша в клие
 
 ## 8. Скрипты (reusable)
 
+- `scripts/download_remaining.py` — докачка фреймов с пропуском уже извлечённых.
 - `scripts/download_frames.py` — батч-загрузка + парсинг OBJ → `frame-dimensions.json`.
 - `scripts/rebuild_dimensions.py` — пересборка JSON по уже извлечённым папкам (рекурсивно; чинит вложенные паки вроде `Wisp/Wisp/TGenWisp.obj`).
+- `scripts/collect_tintmasks.py` — поканальная статистика тинт-масок → `tint-masks.json`.
+- `scripts/build_mesh_map.py` — data-derived индекс codename→suit→меш → `codename-index.json`.
 - `scripts/parse_obj_bounds.py` — габариты отдельного OBJ.
 - `scripts/analyze_tintmask.py` — поканальный разбор тинт-маски.
 - `scripts/crossref.py` — сверка reference-фреймов со `studio/*.json`.

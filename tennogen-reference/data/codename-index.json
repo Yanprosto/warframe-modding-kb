@@ -1,0 +1,629 @@
+{
+  "Alchemist": {
+    "suits": [
+      "/Lotus/Powersuits/Alchemist/Alchemist",
+      "/Lotus/Powersuits/Alchemist/LavosPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Alchemist/AlchemistBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Alchemist/LavosPrime/LavosPrimeBody_skel.fbx"
+    ]
+  },
+  "Anima": {
+    "suits": [
+      "/Lotus/Powersuits/YinYang/EquinoxPrime",
+      "/Lotus/Powersuits/YinYang/YinYang"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Anima/Anima_skel.fbx",
+      "/Lotus/Characters/Tenno/Anima/EquinoxPrimeCombinedBody_skel.fbx"
+    ]
+  },
+  "Antimatter": {
+    "suits": [
+      "/Lotus/Powersuits/AntiMatter/Anti",
+      "/Lotus/Powersuits/AntiMatter/NovaPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Antimatter/AntimatterBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Antimatter/NovaPrimeBody_skel.fbx"
+    ]
+  },
+  "Archer": {
+    "suits": [
+      "/Lotus/Powersuits/Ranger/IvaraPrime",
+      "/Lotus/Powersuits/Ranger/Ranger"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Archer/ArcherDeluxeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Archer/ArcherPrimeBody_skel.fbx"
+    ]
+  },
+  "Bard": {
+    "suits": [
+      "/Lotus/Powersuits/Bard/Bard",
+      "/Lotus/Powersuits/Bard/OctaviaPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Bard/BardBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Bard/OctaviaPrimeBody_skel.fbx"
+    ]
+  },
+  "Berserker": {
+    "suits": [
+      "/Lotus/Powersuits/Berserker/Berserker",
+      "/Lotus/Powersuits/Berserker/ValkyrPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Berserker/BerserkerBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Berserker/ValkyrPrimeBody_skel.fbx"
+    ]
+  },
+  "Brawler": {
+    "suits": [
+      "/Lotus/Powersuits/Brawler/AtlasPrime",
+      "/Lotus/Powersuits/Brawler/Brawler"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Brawler/AtlasPrimeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Brawler/Brawler_skel.fbx"
+    ]
+  },
+  "BrokenWarframe": {
+    "suits": [
+      "/Lotus/Powersuits/BrokenFrame/BrokenFrame",
+      "/Lotus/Powersuits/BrokenFrame/XakuPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/BrokenWarframe/BrokenWarframeEnergyBody_skel.fbx",
+      "/Lotus/Characters/Tenno/BrokenWarframe/XakuPrime/XakuPrimeSkeletonBodyNew_skel.fbx"
+    ]
+  },
+  "Brutalist": {
+    "suits": [
+      "/Lotus/Powersuits/ConcreteFrame/ConcreteFrame"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Brutalist/BrutalistBody_skel.fbx"
+    ]
+  },
+  "Caliban": {
+    "suits": [
+      "/Lotus/Powersuits/Sentient/CalibanPrime",
+      "/Lotus/Powersuits/Sentient/Sentient"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Caliban/CalibanBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Caliban/CalibanPrime/CalibanPrimeBody_skel.fbx"
+    ]
+  },
+  "Choir": {
+    "suits": [
+      "/Lotus/Powersuits/Choir/Choir"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Choir/ChoirBodyNew_skel.fbx"
+    ]
+  },
+  "Dagath": {
+    "suits": [
+      "/Lotus/Powersuits/Dagath/Dagath"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Dagath/DagathBody_skel.fbx"
+    ]
+  },
+  "Decree": {
+    "suits": [
+      "/Lotus/Powersuits/Banshee/Banshee",
+      "/Lotus/Powersuits/Banshee/BansheePrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Decree/BansheePrimeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Decree/DecreeBody_skel.fbx"
+    ]
+  },
+  "DemonFrame": {
+    "suits": [
+      "/Lotus/Powersuits/DemonFrame/DemonFrame"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/DemonFrame/DemonFrameBody_skel.fbx"
+    ]
+  },
+  "Devourer": {
+    "suits": [
+      "/Lotus/Powersuits/Devourer/Devourer",
+      "/Lotus/Powersuits/Devourer/GrendelPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Devourer/DevourerBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Devourer/GrendelPrime/GrendelPrimeBody_skel.fbx"
+    ]
+  },
+  "Dragon": {
+    "suits": [
+      "/Lotus/Powersuits/Dragon/ChromaPrime",
+      "/Lotus/Powersuits/Dragon/Dragon"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Dragon/ChromaPrimeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Dragon/DragonBody_skel.fbx"
+    ]
+  },
+  "Duelist": {
+    "suits": [
+      "/Lotus/Powersuits/Duelist/Duelist"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Duelist/DuelistBody_skel.fbx"
+    ]
+  },
+  "Ember": {
+    "suits": [
+      "/Lotus/Powersuits/Ember/Ember",
+      "/Lotus/Powersuits/Ember/EmberPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Ember/EmberBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Ember/EmberPrimeBody_skel.fbx"
+    ]
+  },
+  "Engineer": {
+    "suits": [
+      "/Lotus/Powersuits/Trapper/Trapper",
+      "/Lotus/Powersuits/Trapper/TrapperPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Engineer/EngineerBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Engineer/EngineerPrimeBody_skel.fbx"
+    ]
+  },
+  "Excalibur": {
+    "suits": [
+      "/Lotus/Powersuits/Excalibur/DarkExcalibur",
+      "/Lotus/Powersuits/Excalibur/Excalibur",
+      "/Lotus/Powersuits/Excalibur/ExcaliburPrime",
+      "/Lotus/Powersuits/Excalibur/ExcaliburUmbra",
+      "/Lotus/Powersuits/Jade/Jade",
+      "/Lotus/Powersuits/Jade/NyxPrime",
+      "/Lotus/Powersuits/Stalker/Stalker"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Excalibur/ExcaliburBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Excalibur/ExcaliburFemaleBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Excalibur/ExcaliburPrimeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Excalibur/NyxPrimeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Excalibur/Umbra/ExcaliburUmbraBody_skel.fbx"
+    ]
+  },
+  "Faerie": {
+    "suits": [
+      "/Lotus/Powersuits/Fairy/Fairy",
+      "/Lotus/Powersuits/Fairy/TitaniaPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Faerie/Faerie_skel.fbx",
+      "/Lotus/Characters/Tenno/Faerie/TitaniaPrimeBody_skel.fbx"
+    ]
+  },
+  "Frost": {
+    "suits": [
+      "/Lotus/Powersuits/Frost/Frost",
+      "/Lotus/Powersuits/Frost/FrostPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Frost/FrostBodyCoat_skel.fbx",
+      "/Lotus/Characters/Tenno/Frost/FrostPrimeBodyCoat_skel.fbx"
+    ]
+  },
+  "Frumentarius": {
+    "suits": [
+      "/Lotus/Powersuits/Frumentarius/Frumentarius"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Frumentarius/FrumentariusBody_skel.fbx"
+    ]
+  },
+  "Garuda": {
+    "suits": [
+      "/Lotus/Powersuits/Garuda/Garuda",
+      "/Lotus/Powersuits/Garuda/GarudaPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Garuda/GarudaBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Garuda/GarudaPrimeBody_skel.fbx"
+    ]
+  },
+  "Glass": {
+    "suits": [
+      "/Lotus/Powersuits/Glass/GaraPrime",
+      "/Lotus/Powersuits/Glass/Glass"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Glass/GaraPrimeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Glass/GlassBody_skel.fbx"
+    ]
+  },
+  "Gunslinger": {
+    "suits": [
+      "/Lotus/Powersuits/Cowgirl/Cowgirl",
+      "/Lotus/Powersuits/Cowgirl/MesaPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Gunslinger/GunslingerBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Gunslinger/MesaPrimeBody_skel.fbx"
+    ]
+  },
+  "Gyre": {
+    "suits": [
+      "/Lotus/Powersuits/Gyre/Gyre",
+      "/Lotus/Powersuits/Gyre/GyrePrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Gyre/GyreBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Gyre/GyrePrime/GyrePrimeBody_skel.fbx"
+    ]
+  },
+  "Harlequin": {
+    "suits": [
+      "/Lotus/Powersuits/Harlequin/Harlequin",
+      "/Lotus/Powersuits/Harlequin/MiragePrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Harlequin/HarlequinBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Harlequin/MiragePrimeBody_skel.fbx"
+    ]
+  },
+  "Hydroid": {
+    "suits": [
+      "/Lotus/Powersuits/Pirate/HydroidPrime",
+      "/Lotus/Powersuits/Pirate/Pirate"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Hydroid/HydroidPrimeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Hydroid/Hydroid_skel.fbx"
+    ]
+  },
+  "Infestation": {
+    "suits": [
+      "/Lotus/Powersuits/Infestation/Infestation",
+      "/Lotus/Powersuits/Infestation/InfestationPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Infestation/InfestationBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Infestation/NidusPrime/NidusPrimeBody_skel.fbx"
+    ]
+  },
+  "Inkblot": {
+    "suits": [
+      "/Lotus/Powersuits/Inkblot/Inkblot"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Inkblot/InkblotBody_skel.fbx"
+    ]
+  },
+  "Koumei": {
+    "suits": [
+      "/Lotus/Powersuits/Koumei/Koumei"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Koumei/KoumeiBody_skel.fbx"
+    ]
+  },
+  "Loki": {
+    "suits": [
+      "/Lotus/Powersuits/Loki/Loki",
+      "/Lotus/Powersuits/Loki/LokiPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Loki/LokiBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Loki/LokiPrimeBody_skel.fbx"
+    ]
+  },
+  "Lycath": {
+    "suits": [
+      "/Lotus/Powersuits/Werewolf/VorunaPrime",
+      "/Lotus/Powersuits/Werewolf/Werewolf"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Lycath/LycathBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Lycath/VorunaPrime/VorunaPrimeBody_skel.fbx"
+    ]
+  },
+  "Mag": {
+    "suits": [
+      "/Lotus/Powersuits/Mag/Mag",
+      "/Lotus/Powersuits/Mag/MagPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Mag/MagBody_skel.fbx"
+    ]
+  },
+  "Magician": {
+    "suits": [
+      "/Lotus/Powersuits/Magician/LimboPrime",
+      "/Lotus/Powersuits/Magician/Magician"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Magician/LimboPrimeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Magician/MagicianBody_skel.fbx"
+    ]
+  },
+  "Medusa": {
+    "suits": [
+      "/Lotus/Powersuits/Saryn/Saryn",
+      "/Lotus/Powersuits/Saryn/SarynPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Medusa/MedusaBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Medusa/SarynPrimeBody_skel.fbx"
+    ]
+  },
+  "MonkeyKing": {
+    "suits": [
+      "/Lotus/Powersuits/MonkeyKing/MonkeyKing",
+      "/Lotus/Powersuits/MonkeyKing/WukongPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/MonkeyKing/MonkeyKingBody_skel.fbx",
+      "/Lotus/Characters/Tenno/MonkeyKing/WukongPrimeBody_skel.fbx"
+    ]
+  },
+  "Mummy": {
+    "suits": [
+      "/Lotus/Powersuits/Sandman/InarosPrime",
+      "/Lotus/Powersuits/Sandman/Sandman"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Mummy/InarosPrimeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Mummy/MummyBody_skel.fbx"
+    ]
+  },
+  "Necromancer": {
+    "suits": [
+      "/Lotus/Powersuits/Necro/Necro",
+      "/Lotus/Powersuits/Necro/NekrosPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Necromancer/NecromancerBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Necromancer/NekrosPrimeBody_skel.fbx"
+    ]
+  },
+  "Nezha": {
+    "suits": [
+      "/Lotus/Powersuits/Nezha/Nezha",
+      "/Lotus/Powersuits/Nezha/NezhaPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Nezha/NezhaBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Nezha/NezhaPrimeBody_skel.fbx"
+    ]
+  },
+  "Ninja": {
+    "suits": [
+      "/Lotus/Powersuits/Ninja/AshPrime",
+      "/Lotus/Powersuits/Ninja/Ninja"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Ninja/AshPrimeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Ninja/NinjaBody_skel.fbx"
+    ]
+  },
+  "Nokko": {
+    "suits": [
+      "/Lotus/Powersuits/Nokko/Nokko"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Nokko/NokkoBody_skel.fbx"
+    ]
+  },
+  "Odalisk": {
+    "suits": [
+      "/Lotus/Powersuits/Odalisk/Odalisk",
+      "/Lotus/Powersuits/Odalisk/ProteaPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Odalisk/OdaliskBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Odalisk/ProteaPrime/ProteaPrimeBody_skel.fbx"
+    ]
+  },
+  "Oraxia": {
+    "suits": [
+      "/Lotus/Powersuits/Oraxia/Oraxia"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Oraxia/OraxiaBody_skel.fbx"
+    ]
+  },
+  "Pacifist": {
+    "suits": [
+      "/Lotus/Powersuits/Pacifist/BaruukPrime",
+      "/Lotus/Powersuits/Pacifist/Pacifist"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Pacifist/BaruukPrime/BaruukPrimeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Pacifist/PacifistBody_skel.fbx"
+    ]
+  },
+  "Pagemaster": {
+    "suits": [
+      "/Lotus/Powersuits/Pagemaster/Pagemaster"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Pagemaster/Pagemaster_Body_skel.fbx"
+    ]
+  },
+  "Paladin": {
+    "suits": [
+      "/Lotus/Powersuits/Paladin/Paladin",
+      "/Lotus/Powersuits/Paladin/PaladinPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Paladin/PaladinPrimeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Paladin/Paladin_skel.fbx"
+    ]
+  },
+  "PaxDuviricus": {
+    "suits": [
+      "/Lotus/Powersuits/PaxDuviricus/PaxDuviricus"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/PaxDuviricus/PaxDuviricusBody_skel.fbx"
+    ]
+  },
+  "Priest": {
+    "suits": [
+      "/Lotus/Powersuits/Priest/HarrowPrime",
+      "/Lotus/Powersuits/Priest/Priest"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Priest/HarrowDeluxe/HarrowDeluxeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Priest/HarrowPrimeBody_skel.fbx"
+    ]
+  },
+  "Quill": {
+    "suits": [
+      "/Lotus/Powersuits/Khora/Khora",
+      "/Lotus/Powersuits/Khora/KhoraPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Quill/KhoraDeluxe/KhoraDeluxeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Quill/KhoraPrime/KhoraPrimeBody_skel.fbx"
+    ]
+  },
+  "Revenant": {
+    "suits": [
+      "/Lotus/Powersuits/Revenant/Revenant",
+      "/Lotus/Powersuits/Revenant/RevenantPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Revenant/RevenantBody_skel.fbx"
+    ]
+  },
+  "Rhino": {
+    "suits": [
+      "/Lotus/Powersuits/Rhino/Rhino",
+      "/Lotus/Powersuits/Rhino/RhinoPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Rhino/RhinoBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Rhino/RhinoPrimeBody_skel.fbx"
+    ]
+  },
+  "Sapient": {
+    "suits": [
+      "/Lotus/Powersuits/Runner/GaussPrime",
+      "/Lotus/Powersuits/Runner/Runner"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Sapient/GaussPrime/GaussPrimeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Sapient/SapientBody_skel.fbx"
+    ]
+  },
+  "Shield": {
+    "suits": [
+      "/Lotus/Powersuits/IronFrame/IronFrame",
+      "/Lotus/Powersuits/IronFrame/IronFramePrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Shield/HildrynPrime/HildrynPrimeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Shield/ShieldBody_skel.fbx"
+    ]
+  },
+  "SiriusOrion": {
+    "suits": [
+      "/Lotus/Powersuits/SiriusOrion/SiriusSuit"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/SiriusOrion/Sirius/SiriusBody_skel.fbx"
+    ]
+  },
+  "Stalactis": {
+    "suits": [
+      "/Lotus/Powersuits/Geode/CitrinePrime",
+      "/Lotus/Powersuits/Geode/Geode"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Stalactis/CitrinePrime/CitrinePrimeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Stalactis/StalactisBody_skel.fbx"
+    ]
+  },
+  "Styanax": {
+    "suits": [
+      "/Lotus/Powersuits/Hoplite/Hoplite",
+      "/Lotus/Powersuits/Hoplite/StyanaxPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Styanax/StyanaxBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Styanax/StyanaxPrime/StyanaxPrimeBody_skel.fbx"
+    ]
+  },
+  "Temple": {
+    "suits": [
+      "/Lotus/Powersuits/Temple/Temple"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Temple/TempleBody_skel.fbx"
+    ]
+  },
+  "Tengu": {
+    "suits": [
+      "/Lotus/Powersuits/Tengu/Tengu",
+      "/Lotus/Powersuits/Tengu/ZephyrPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Tengu/Tengu_skel.fbx",
+      "/Lotus/Characters/Tenno/Tengu/ZephyrPrimeBody_skel.fbx"
+    ]
+  },
+  "Trinity": {
+    "suits": [
+      "/Lotus/Powersuits/Trinity/Trinity",
+      "/Lotus/Powersuits/Trinity/TrinityPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Trinity/TrinityBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Trinity/TrinityPrimeBody_skel.fbx"
+    ]
+  },
+  "Volt": {
+    "suits": [
+      "/Lotus/Powersuits/Volt/Volt",
+      "/Lotus/Powersuits/Volt/VoltPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Volt/PrimeCharacterABody_skel.fbx",
+      "/Lotus/Characters/Tenno/Volt/VoltBody_skel.fbx"
+    ]
+  },
+  "Wisp": {
+    "suits": [
+      "/Lotus/Powersuits/Wisp/Wisp",
+      "/Lotus/Powersuits/Wisp/WispPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Wisp/WispBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Wisp/WispPrime/WispPrimeBody_skel.fbx"
+    ]
+  },
+  "Wraithe": {
+    "suits": [
+      "/Lotus/Powersuits/Wraith/SevagothPrime",
+      "/Lotus/Powersuits/Wraith/Wraith"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Wraithe/SevagothPrime/SevagothPrimeBody_skel.fbx",
+      "/Lotus/Characters/Tenno/Wraithe/WraitheBody_skel.fbx"
+    ]
+  },
+  "Yareli": {
+    "suits": [
+      "/Lotus/Powersuits/Yareli/Yareli",
+      "/Lotus/Powersuits/Yareli/YareliPrime"
+    ],
+    "base_meshes": [
+      "/Lotus/Characters/Tenno/Yareli/YareliBody_skel.fbx"
+    ]
+  }
+}

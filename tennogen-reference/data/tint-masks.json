@@ -1,0 +1,1278 @@
+{
+  "Ash": {
+    "TGenAshBladeTintMask.png": {
+      "A": 0.0302,
+      "B": 0.6343,
+      "G": 0.9617,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        1024,
+        2048
+      ]
+    },
+    "TGenAshBodyTintMask_d.png": {
+      "A": 0.0036,
+      "B": 0.4004,
+      "G": 0.3186,
+      "R": 0.0839,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenAshHelmetTintMask.png": {
+      "A": 0.001,
+      "B": 0.1024,
+      "G": 0.6598,
+      "R": 0.2191,
+      "full_channels": [],
+      "size": [
+        1024,
+        2048
+      ]
+    }
+  },
+  "Atlas": {
+    "TGenAtlasBodyTintMask_d.png": {
+      "A": 0.0511,
+      "B": 0.1763,
+      "G": 0.1943,
+      "R": 0.3071,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenAtlasHelmetTintMask_d.png": {
+      "A": 0.0001,
+      "B": 0.0301,
+      "G": 0.1424,
+      "R": 0.3857,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Banshee": {
+    "TGenBansheeBodyTintMask.png": {
+      "A": 0.0066,
+      "B": 0.2512,
+      "G": 0.2176,
+      "R": 0.4782,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenBansheeBodyTintMask_d.png": {
+      "A": 0.0066,
+      "B": 0.2512,
+      "G": 0.2176,
+      "R": 0.4782,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenBansheeHelmetTintMask.png": {
+      "A": 0.0222,
+      "B": 0.1585,
+      "G": 0.2266,
+      "R": 0.6852,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    },
+    "TGenBansheeHelmetTintMask_d.png": {
+      "A": 0.0222,
+      "B": 0.1585,
+      "G": 0.2266,
+      "R": 0.6852,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    },
+    "TGenBansheeShoulderTintMask.png": {
+      "A": 0.0001,
+      "B": 0.1017,
+      "G": 0.2447,
+      "R": 0.1274,
+      "full_channels": [],
+      "size": [
+        1024,
+        512
+      ]
+    }
+  },
+  "Baruuk": {
+    "BaruukBodyTintMask_d.png": {
+      "A": 0.0545,
+      "B": 0.5164,
+      "G": 0.3671,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "BaruukClothTintMask_d.png": {
+      "A": 0.3474,
+      "B": 0.8128,
+      "G": 0.0045,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "BaruukHelmetTintMask_d.png": {
+      "A": 0.1391,
+      "B": 0.5074,
+      "G": 0.2204,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "Chroma": {
+    "TGenChromaBodyTintMask_d.png": {
+      "A": 0.0091,
+      "B": 0.5545,
+      "G": 0.4564,
+      "R": 0.5701,
+      "full_channels": [],
+      "size": [
+        1024,
+        2048
+      ]
+    },
+    "TGenChromaPeltTintMask_d.png": {
+      "A": 0.0069,
+      "B": 0.0517,
+      "G": 0.5568,
+      "R": 0.5674,
+      "full_channels": [],
+      "size": [
+        1024,
+        2048
+      ]
+    }
+  },
+  "Ember": {
+    "TGenEmberBodyTintMask_d.png": {
+      "A": 0.0252,
+      "B": 0.369,
+      "G": 0.2181,
+      "R": 0.1765,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenEmberHelmetTintMask_d.png": {
+      "A": 0.144,
+      "B": 0.2747,
+      "G": 0.3382,
+      "R": 0.181,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Equinox": {
+    "TGenEquinoxCombinedClothTintMask_d.png": {
+      "A": 0.1852,
+      "B": 0.1587,
+      "G": 0.1876,
+      "R": 0.3809,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenEquinoxCombinedLegsTintMask_d.png": {
+      "A": 0.0929,
+      "B": 0.1166,
+      "G": 0.2269,
+      "R": 0.9945,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenEquinoxCombinedTorsoTintMask_d.png": {
+      "A": 0.0213,
+      "B": 0.5139,
+      "G": 0.1697,
+      "R": 0.6816,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenEquinoxDayBodyTintMask_d.png": {
+      "A": 0.2433,
+      "B": 0.0,
+      "G": 0.7496,
+      "R": 0.259,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenEquinoxNightBodyTintMask_d.png": {
+      "A": 0.0,
+      "B": 0.9243,
+      "G": 0.0594,
+      "R": 0.9862,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenEquinoxNightClothTintMask_d.png": {
+      "A": 0.0001,
+      "B": 0.9709,
+      "G": 0.0238,
+      "R": 0.7161,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "Frost": {
+    "TGenFrostArmEnginesTintMask_d.png": {
+      "A": 0.0529,
+      "B": 0.8321,
+      "G": 0.4572,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenFrostBodyTintMask_d.png": {
+      "A": 0.0242,
+      "B": 0.2631,
+      "G": 0.1558,
+      "R": 0.3832,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenFrostHelmetTintMask_d.png": {
+      "A": 0.0437,
+      "B": 0.2086,
+      "G": 0.1038,
+      "R": 0.3779,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Gara": {
+    "TGenGaraBodyGlassPartsTintMask_d.png": {
+      "A": 1.0,
+      "B": 1.0,
+      "G": 0.0,
+      "R": 0.0,
+      "full_channels": [
+        "B",
+        "A"
+      ],
+      "size": [
+        128,
+        128
+      ]
+    },
+    "TGenGaraBodyTintMask_d.png": {
+      "A": 0.0482,
+      "B": 0.0552,
+      "G": 0.3118,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenGaraHelmetTintMask_d.png": {
+      "A": 0.0315,
+      "B": 0.4082,
+      "G": 0.4032,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Garuda": {
+    "GarudaBodyTintMask_d.png": {
+      "A": 0.0286,
+      "B": 0.2556,
+      "G": 0.5666,
+      "R": 0.9993,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "GarudaClawsTintMask_d.png": {
+      "A": 0.2815,
+      "B": 0.7574,
+      "G": 0.1315,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        1024,
+        2048
+      ]
+    },
+    "GarudaHelmetTintMask_d.png": {
+      "A": 0.0205,
+      "B": 0.2107,
+      "G": 0.5352,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Gauss": {
+    "GaussBodyTintMask_d.png": {
+      "A": 0.8288,
+      "B": 0.2503,
+      "G": 0.1783,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "GaussHelmetTintMask_d.png": {
+      "A": 0.9557,
+      "B": 0.2307,
+      "G": 0.2611,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Grendel": {
+    "GrendelBallTintMask_d.png": {
+      "A": 0.0498,
+      "B": 0.0395,
+      "G": 0.2421,
+      "R": 0.7047,
+      "full_channels": [],
+      "size": [
+        1024,
+        2048
+      ]
+    },
+    "GrendelBodyTintMask_d.png": {
+      "A": 0.1067,
+      "B": 0.1913,
+      "G": 0.3908,
+      "R": 0.8993,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "GrendelHelmetTintMask_d.png": {
+      "A": 0.1603,
+      "B": 0.1913,
+      "G": 0.1778,
+      "R": 0.638,
+      "full_channels": [],
+      "size": [
+        1024,
+        2048
+      ]
+    }
+  },
+  "Harrow": {
+    "TGenHarrowBodyTintMask_d.png": {
+      "A": 0.3696,
+      "B": 0.1533,
+      "G": 0.446,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenHarrowClothTintMask_d.png": {
+      "A": 0.0001,
+      "B": 0.3957,
+      "G": 0.0645,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        1024,
+        2048
+      ]
+    },
+    "TGenHarrowHelmetTintMask_d.png": {
+      "A": 0.4685,
+      "B": 0.0606,
+      "G": 0.1877,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Hildryn": {
+    "HildrynBodyTintMask_d.png": {
+      "A": 0.1314,
+      "B": 0.0318,
+      "G": 0.2357,
+      "R": 0.8388,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "HildrynHelmetTintMask_d.png": {
+      "A": 0.1295,
+      "B": 0.0442,
+      "G": 0.1376,
+      "R": 0.7256,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Hydroid": {
+    "TGenHydroidBodyTintMask_d.png": {
+      "A": 0.1797,
+      "B": 0.1492,
+      "G": 0.2373,
+      "R": 0.9973,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenHydroidHelmetTintMask_d.png": {
+      "A": 0.113,
+      "B": 0.3165,
+      "G": 0.0,
+      "R": 0.107,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Inaros": {
+    "TGenInarosBodyTintMask_d.png": {
+      "A": 0.3295,
+      "B": 0.075,
+      "G": 0.3937,
+      "R": 0.7971,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenInarosHelmetTintMask_d.png": {
+      "A": 0.0578,
+      "B": 0.4474,
+      "G": 0.2239,
+      "R": 0.7846,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Khora": {
+    "TGenKhoraBodyTintMask_d.png": {
+      "A": 0.1992,
+      "B": 0.4716,
+      "G": 0.2443,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenKhoraHelmetTintMask_d.png": {
+      "A": 0.1769,
+      "B": 0.3252,
+      "G": 0.306,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Limbo": {
+    "TGenLimboBodyTintMask_d.png": {
+      "A": 0.0257,
+      "B": 0.0851,
+      "G": 0.1304,
+      "R": 0.9783,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenLimboHelmetTintMask_d.png": {
+      "A": 0.2167,
+      "B": 0.3685,
+      "G": 0.0627,
+      "R": 0.9586,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "Loki": {
+    "TGenLokiBodyTintMask_d.png": {
+      "A": 0.0139,
+      "B": 0.0408,
+      "G": 0.3394,
+      "R": 0.513,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenLokiHelmetTintMask_d.png": {
+      "A": 0.01,
+      "B": 0.0187,
+      "G": 0.4077,
+      "R": 0.4169,
+      "full_channels": [],
+      "size": [
+        1024,
+        2048
+      ]
+    }
+  },
+  "Mag": {
+    "TGenMagBodyTintMask_d.png": {
+      "A": 0.0073,
+      "B": 0.0182,
+      "G": 0.107,
+      "R": 0.7236,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenMagHelmetTintMask_d.png": {
+      "A": 0.0065,
+      "B": 0.0295,
+      "G": 0.2337,
+      "R": 0.8202,
+      "full_channels": [],
+      "size": [
+        1024,
+        2048
+      ]
+    }
+  },
+  "Mesa": {
+    "TGenMesaBodyTintMask_d.png": {
+      "A": 0.0793,
+      "B": 0.1534,
+      "G": 0.1774,
+      "R": 0.8538,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenMesaGunTintMask_d.png": {
+      "A": 0.0998,
+      "B": 0.0,
+      "G": 0.0,
+      "R": 0.0,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    },
+    "TGenMesaHelmetTintMask_d.png": {
+      "A": 0.4436,
+      "B": 0.0897,
+      "G": 0.0296,
+      "R": 0.0,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Mirage": {
+    "TGenMirageBodyTintMask_d.png": {
+      "A": 0.2018,
+      "B": 0.221,
+      "G": 0.2054,
+      "R": 0.261,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenMirageHelmetTintMask_d.png": {
+      "A": 0.0941,
+      "B": 0.2112,
+      "G": 0.0398,
+      "R": 0.4861,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Nekros": {
+    "TGenNekrosBodyTintMask_d.png": {
+      "A": 0.0221,
+      "B": 0.0415,
+      "G": 0.4759,
+      "R": 0.2315,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenNekrosHelmetTintMask_d.png": {
+      "A": 0.2817,
+      "B": 0.1193,
+      "G": 0.2797,
+      "R": 0.0149,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    },
+    "TGenNekrosMortosTintMask_d.png": {
+      "A": 0.0031,
+      "B": 0.061,
+      "G": 0.061,
+      "R": 0.2702,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Nezha": {
+    "TGenNezhaBodyTintMask_d.png": {
+      "A": 0.1115,
+      "B": 0.117,
+      "G": 0.1115,
+      "R": 0.9659,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenNezhaHelmetTintMask_d.png": {
+      "A": 0.1712,
+      "B": 0.4605,
+      "G": 0.0178,
+      "R": 0.9989,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Nidus": {
+    "TGenNidusBodyTintMask_d.png": {
+      "A": 0.1415,
+      "B": 0.4136,
+      "G": 0.2552,
+      "R": 0.8135,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenNidusHelmetTintMask_d.png": {
+      "A": 0.1072,
+      "B": 0.7532,
+      "G": 0.105,
+      "R": 0.1627,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Nova": {
+    "TGenNovaBodyTintMask_d.png": {
+      "A": 0.0203,
+      "B": 0.0192,
+      "G": 0.4185,
+      "R": 0.5697,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenNovaHelmetTintMask_d.png": {
+      "A": 0.0393,
+      "B": 0.0,
+      "G": 0.0,
+      "R": 0.5894,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Nyx": {
+    "TGenNyxBodyTintMask_d.png": {
+      "A": 0.0109,
+      "B": 0.1002,
+      "G": 0.057,
+      "R": 0.2445,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenNyxHelmetTintMask_d.png": {
+      "A": 0.0081,
+      "B": 0.037,
+      "G": 0.2731,
+      "R": 0.2754,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Oberon": {
+    "TGenOberonBodyTintMask_d.png": {
+      "A": 0.1225,
+      "B": 0.2475,
+      "G": 0.3783,
+      "R": 0.5643,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenOberonHelmetTintMask_d.png": {
+      "A": 0.0393,
+      "B": 0.3237,
+      "G": 0.2387,
+      "R": 0.7232,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Octavia": {
+    "TGenOctaviaBodyTintMask_d.png": {
+      "A": 0.1931,
+      "B": 0.2268,
+      "G": 0.6975,
+      "R": 0.1904,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenOctaviaHelmetTintMask_d.png": {
+      "A": 0.145,
+      "B": 0.0755,
+      "G": 0.7475,
+      "R": 0.2145,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Protea": {
+    "ProteaGearTintMask_d.png": {
+      "A": 0.0811,
+      "B": 0.067,
+      "G": 0.1256,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        1024
+      ]
+    },
+    "ProteaHelmetTintMask_d.png": {
+      "A": 0.0594,
+      "B": 0.1676,
+      "G": 0.3228,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        1024
+      ]
+    },
+    "ProteaTintMask_d.png": {
+      "A": 0.0572,
+      "B": 0.2908,
+      "G": 0.1212,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "Revenant": {
+    "RevenantBodyTintMask_d.png": {
+      "A": 1.0,
+      "B": 0.296,
+      "G": 0.3194,
+      "R": 0.2567,
+      "full_channels": [
+        "A"
+      ],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "RevenantHelmetTintMask_d.png": {
+      "A": 1.0,
+      "B": 0.3443,
+      "G": 0.2394,
+      "R": 0.2559,
+      "full_channels": [
+        "A"
+      ],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Rhino": {
+    "TGenRhinoBodyTintMask_d.png": {
+      "A": 0.0005,
+      "B": 0.0353,
+      "G": 0.4648,
+      "R": 0.3776,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenRhinoHelmetTintMask_d.png": {
+      "A": 0.0011,
+      "B": 0.0595,
+      "G": 0.2939,
+      "R": 0.4353,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Saryn": {
+    "TGenSarynBodyTintMask_d.png": {
+      "A": 0.2846,
+      "B": 0.1512,
+      "G": 0.2345,
+      "R": 0.1755,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenSarynHelmetTintMask_d.png": {
+      "A": 0.0001,
+      "B": 0.0782,
+      "G": 0.1216,
+      "R": 0.4923,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Titania": {
+    "TGenTitaniaBodyTintMask_d.png": {
+      "A": 0.232,
+      "B": 0.3537,
+      "G": 0.1285,
+      "R": 0.9704,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenTitaniaButterflyTintMask_d.png": {
+      "A": 0.2756,
+      "B": 0.358,
+      "G": 0.0,
+      "R": 0.0,
+      "full_channels": [],
+      "size": [
+        1024,
+        512
+      ]
+    },
+    "TGenTitaniaHelmetTintMask_d.png": {
+      "A": 0.1986,
+      "B": 0.3373,
+      "G": 0.3483,
+      "R": 0.9127,
+      "full_channels": [],
+      "size": [
+        1024,
+        2048
+      ]
+    },
+    "TGenTitaniaWingsTintMask_d.png": {
+      "A": 0.0888,
+      "B": 0.8519,
+      "G": 0.1898,
+      "R": 0.0458,
+      "full_channels": [],
+      "size": [
+        1024,
+        2048
+      ]
+    }
+  },
+  "Trinity": {
+    "TGenTrinityBodyTintMask_d.png": {
+      "A": 0.0275,
+      "B": 0.154,
+      "G": 0.3633,
+      "R": 0.2939,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenTrinityHelmetTintMask_d.png": {
+      "A": 0.0435,
+      "B": 0.1351,
+      "G": 0.1781,
+      "R": 0.2514,
+      "full_channels": [],
+      "size": [
+        1024,
+        2048
+      ]
+    }
+  },
+  "Valkyr": {
+    "TGenValkyrBodyTintMask_d.png": {
+      "A": 0.0315,
+      "B": 0.1362,
+      "G": 0.2714,
+      "R": 0.5597,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenValkyrHelmetTintMask_d.png": {
+      "A": 0.0213,
+      "B": 0.1102,
+      "G": 0.0732,
+      "R": 0.5269,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Vauban": {
+    "TGenVaubanBodyTintMask_d.png": {
+      "A": 0.0418,
+      "B": 0.2644,
+      "G": 0.2284,
+      "R": 0.3358,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenVaubanHelmetTintMask_d.png": {
+      "A": 0.1853,
+      "B": 0.1061,
+      "G": 0.4307,
+      "R": 0.8083,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Volt": {
+    "TGenVoltBodyTintMask_d.png": {
+      "A": 0.0235,
+      "B": 0.258,
+      "G": 0.4761,
+      "R": 0.9918,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenVoltHelmetTintMask_d.png": {
+      "A": 0.0025,
+      "B": 0.0893,
+      "G": 0.317,
+      "R": 0.6084,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Wisp": {
+    "WispBodyTintMask_d.png": {
+      "A": 0.1623,
+      "B": 0.0794,
+      "G": 0.2576,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "WispClothTintMask_d.png": {
+      "A": 0.5072,
+      "B": 0.5423,
+      "G": 0.0,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        1024,
+        2048
+      ]
+    },
+    "WispHelmetTintMask_d.png": {
+      "A": 0.4319,
+      "B": 0.431,
+      "G": 0.1249,
+      "R": 1.0,
+      "full_channels": [
+        "R"
+      ],
+      "size": [
+        1024,
+        2048
+      ]
+    }
+  },
+  "Xaku": {
+    "XakuBodyATintMask_d.png": {
+      "A": 0.0804,
+      "B": 0.2113,
+      "G": 0.2258,
+      "R": 0.7715,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "XakuBodyBTintMask_d.png": {
+      "A": 0.3906,
+      "B": 0.3167,
+      "G": 0.1323,
+      "R": 0.978,
+      "full_channels": [],
+      "size": [
+        1024,
+        2048
+      ]
+    },
+    "XakuHelmetTintMask_d.png": {
+      "A": 0.1838,
+      "B": 0.2953,
+      "G": 0.2082,
+      "R": 0.7495,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  },
+  "Zephyr": {
+    "TGenZephyrBodyTintMask_d.png": {
+      "A": 0.9179,
+      "B": 0.0681,
+      "G": 0.1367,
+      "R": 0.811,
+      "full_channels": [],
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "TGenZephyrHelmetTintMask_d.png": {
+      "A": 0.0288,
+      "B": 0.1422,
+      "G": 0.1727,
+      "R": 0.8084,
+      "full_channels": [],
+      "size": [
+        2048,
+        1024
+      ]
+    }
+  }
+}
