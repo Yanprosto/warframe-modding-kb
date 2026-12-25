@@ -1,0 +1,926 @@
+{
+  "source": "GaussDeluxeIIBody_skel.glb",
+  "units": "meters",
+  "boneCount": 104,
+  "world": {
+    "GAME_C1_ROOT": {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "parent": null
+    },
+    "GAME_C1_HIP1": {
+      "pos": [
+        -0.00063,
+        1.092795,
+        -0.008468
+      ],
+      "parent": "GAME_C1_ROOT"
+    },
+    "GAME_C1_SPINE1": {
+      "pos": [
+        -0.00063,
+        1.092795,
+        -0.008468
+      ],
+      "parent": "GAME_C1_HIP1"
+    },
+    "GAME_C1_SPINE2": {
+      "pos": [
+        -0.000473,
+        1.143417,
+        -0.008771
+      ],
+      "parent": "GAME_C1_SPINE1"
+    },
+    "GAME_C1_SPINE3": {
+      "pos": [
+        -0.000315,
+        1.194039,
+        -0.009073
+      ],
+      "parent": "GAME_C1_SPINE2"
+    },
+    "GAME_C1_SPINE4": {
+      "pos": [
+        -0.000158,
+        1.244661,
+        -0.009376
+      ],
+      "parent": "GAME_C1_SPINE3"
+    },
+    "GAME_C1_SPINE5": {
+      "pos": [
+        0,
+        1.295282,
+        -0.009678
+      ],
+      "parent": "GAME_C1_SPINE4"
+    },
+    "GAME_L1_CLAV1": {
+      "pos": [
+        0.036855,
+        1.437384,
+        -0.040393
+      ],
+      "parent": "GAME_C1_SPINE5"
+    },
+    "GAME_L1_ARM1": {
+      "pos": [
+        0.181475,
+        1.483264,
+        -0.05781
+      ],
+      "parent": "GAME_L1_CLAV1"
+    },
+    "GAME_L1_TWIST1": {
+      "pos": [
+        0.247648,
+        1.411986,
+        -0.068347
+      ],
+      "parent": "GAME_L1_ARM1"
+    },
+    "GAME_L1_TWIST1B": {
+      "pos": [
+        0.247648,
+        1.411986,
+        -0.068347
+      ],
+      "parent": "GAME_L1_TWIST1"
+    },
+    "ATT_L1_SHOULDERARMOUR": {
+      "pos": [
+        0.243918,
+        1.477829,
+        -0.064293
+      ],
+      "parent": "GAME_L1_ARM1"
+    },
+    "GAME_C1_NECK1": {
+      "pos": [
+        0,
+        1.581252,
+        -0.016542
+      ],
+      "parent": "GAME_C1_SPINE5"
+    },
+    "GAME_C1_NECK2": {
+      "pos": [
+        0,
+        1.624017,
+        -0.00432
+      ],
+      "parent": "GAME_C1_NECK1"
+    },
+    "GAME_C1_HEAD1": {
+      "pos": [
+        0,
+        1.665988,
+        0.010818
+      ],
+      "parent": "GAME_C1_NECK2"
+    },
+    "GAME_C1_JAW1": {
+      "pos": [
+        0,
+        1.676131,
+        0.017543
+      ],
+      "parent": "GAME_C1_HEAD1"
+    },
+    "GAME_C1_JAW2": {
+      "pos": [
+        0,
+        1.620983,
+        0.107293
+      ],
+      "parent": "GAME_C1_JAW1"
+    },
+    "GAME_R1_CLAV1": {
+      "pos": [
+        -0.036856,
+        1.437379,
+        -0.040393
+      ],
+      "parent": "GAME_C1_SPINE5"
+    },
+    "GAME_R1_ARM1": {
+      "pos": [
+        -0.181476,
+        1.48326,
+        -0.057809
+      ],
+      "parent": "GAME_R1_CLAV1"
+    },
+    "GAME_R1_TWIST1": {
+      "pos": [
+        -0.24765,
+        1.41199,
+        -0.068347
+      ],
+      "parent": "GAME_R1_ARM1"
+    },
+    "GAME_R1_TWIST1B": {
+      "pos": [
+        -0.24765,
+        1.41199,
+        -0.068347
+      ],
+      "parent": "GAME_R1_TWIST1"
+    },
+    "ATT_R1_SHOULDERARMOUR": {
+      "pos": [
+        -0.243918,
+        1.47783,
+        -0.064293
+      ],
+      "parent": "GAME_R1_ARM1"
+    },
+    "GAME_C1_RIFLEATTACH": {
+      "pos": [
+        0,
+        1.446966,
+        -0.16437
+      ],
+      "parent": "GAME_C1_SPINE5"
+    },
+    "ATT_C1_CHESTARMOUR": {
+      "pos": [
+        -0.000001,
+        1.379639,
+        0.105793
+      ],
+      "parent": "GAME_C1_SPINE5"
+    },
+    "GAME_L1_LEG1": {
+      "pos": [
+        0.093133,
+        0.987804,
+        -0.013361
+      ],
+      "parent": "GAME_C1_HIP1"
+    },
+    "GAME_L1_LEG2": {
+      "pos": [
+        0.125757,
+        0.5619,
+        0.000331
+      ],
+      "parent": "GAME_L1_LEG1"
+    },
+    "ATT_L1_VENTLEG2": {
+      "pos": [
+        0.132016,
+        0.562608,
+        -0.000302
+      ],
+      "parent": "GAME_L1_LEG2"
+    },
+    "ATT_L1_VENTLEG1": {
+      "pos": [
+        0.103873,
+        0.988473,
+        -0.01457
+      ],
+      "parent": "GAME_L1_LEG1"
+    },
+    "GAME_R1_LEG1": {
+      "pos": [
+        -0.094393,
+        0.987805,
+        -0.013361
+      ],
+      "parent": "GAME_C1_HIP1"
+    },
+    "GAME_R1_LEG2": {
+      "pos": [
+        -0.125606,
+        0.561795,
+        0.000318
+      ],
+      "parent": "GAME_R1_LEG1"
+    },
+    "ATT_R1_VENTLEG2": {
+      "pos": [
+        -0.130628,
+        0.56238,
+        -0.000192
+      ],
+      "parent": "GAME_R1_LEG2"
+    },
+    "ATT_R1_VENTLEG1": {
+      "pos": [
+        -0.103892,
+        0.988365,
+        -0.014445
+      ],
+      "parent": "GAME_R1_LEG1"
+    },
+    "GAME_L1_COMMUNICATORATTACH": {
+      "pos": [
+        0.183342,
+        1.031192,
+        -0.009603
+      ],
+      "parent": "GAME_C1_HIP1"
+    },
+    "GAME_R1_HOLSTERATTACH": {
+      "pos": [
+        -0.208758,
+        0.991406,
+        -0.030916
+      ],
+      "parent": "GAME_C1_HIP1"
+    },
+    "GAME_L1_TRICORDERATTACH": {
+      "pos": [
+        0.095847,
+        1.065082,
+        -0.127278
+      ],
+      "parent": "GAME_C1_HIP1"
+    },
+    "GAME_L1_HOLSTERATTACH": {
+      "pos": [
+        0.208757,
+        0.991406,
+        -0.030916
+      ],
+      "parent": "GAME_C1_HIP1"
+    },
+    "GAME_R1_COMMUNICATORATTACH": {
+      "pos": [
+        -0.183342,
+        1.031192,
+        -0.009603
+      ],
+      "parent": "GAME_C1_HIP1"
+    },
+    "GAME_R1_TRICORDERATTACH": {
+      "pos": [
+        -0.095848,
+        1.065082,
+        -0.127278
+      ],
+      "parent": "GAME_C1_HIP1"
+    },
+    "GAME_R1_ARM2": {
+      "pos": [
+        -0.381991,
+        1.26728,
+        -0.089741
+      ],
+      "parent": "GAME_R1_ARM1"
+    },
+    "GAME_R1_TWIST2": {
+      "pos": [
+        -0.418422,
+        1.23067,
+        -0.06992
+      ],
+      "parent": "GAME_R1_ARM2"
+    },
+    "GAME_R1_ARM3": {
+      "pos": [
+        -0.562955,
+        1.08544,
+        0.008715
+      ],
+      "parent": "GAME_R1_ARM2"
+    },
+    "GAME_R1_FINGER1": {
+      "pos": [
+        -0.593952,
+        1.018011,
+        0.063195
+      ],
+      "parent": "GAME_R1_ARM3"
+    },
+    "GAME_R1_FINGER2": {
+      "pos": [
+        -0.604509,
+        0.989602,
+        0.076477
+      ],
+      "parent": "GAME_R1_FINGER1"
+    },
+    "GAME_R1_FINGER3": {
+      "pos": [
+        -0.61089,
+        0.964272,
+        0.087015
+      ],
+      "parent": "GAME_R1_FINGER2"
+    },
+    "GAME_R1_FINGER4": {
+      "pos": [
+        -0.602245,
+        1.009991,
+        0.037354
+      ],
+      "parent": "GAME_R1_ARM3"
+    },
+    "GAME_R1_FINGER5": {
+      "pos": [
+        -0.615889,
+        0.976312,
+        0.048244
+      ],
+      "parent": "GAME_R1_FINGER4"
+    },
+    "GAME_R1_FINGER6": {
+      "pos": [
+        -0.623301,
+        0.946641,
+        0.055427
+      ],
+      "parent": "GAME_R1_FINGER5"
+    },
+    "GAME_R1_FINGER7": {
+      "pos": [
+        -0.605143,
+        1.00575,
+        0.011548
+      ],
+      "parent": "GAME_R1_ARM3"
+    },
+    "GAME_R1_FINGER8": {
+      "pos": [
+        -0.620186,
+        0.969806,
+        0.013038
+      ],
+      "parent": "GAME_R1_FINGER7"
+    },
+    "GAME_R1_FINGER9": {
+      "pos": [
+        -0.62532,
+        0.943623,
+        0.013431
+      ],
+      "parent": "GAME_R1_FINGER8"
+    },
+    "GAME_R1_FINGER10": {
+      "pos": [
+        -0.604334,
+        1.005061,
+        -0.01043
+      ],
+      "parent": "GAME_R1_ARM3"
+    },
+    "GAME_R1_FINGER11": {
+      "pos": [
+        -0.615836,
+        0.974769,
+        -0.016436
+      ],
+      "parent": "GAME_R1_FINGER10"
+    },
+    "GAME_R1_FINGER12": {
+      "pos": [
+        -0.620019,
+        0.956405,
+        -0.021136
+      ],
+      "parent": "GAME_R1_FINGER11"
+    },
+    "GAME_R1_FINGER13": {
+      "pos": [
+        -0.555241,
+        1.07255,
+        0.027751
+      ],
+      "parent": "GAME_R1_ARM3"
+    },
+    "GAME_R1_FINGER14": {
+      "pos": [
+        -0.543087,
+        1.05436,
+        0.060126
+      ],
+      "parent": "GAME_R1_FINGER13"
+    },
+    "GAME_R1_FINGER15": {
+      "pos": [
+        -0.533421,
+        1.02895,
+        0.074857
+      ],
+      "parent": "GAME_R1_FINGER14"
+    },
+    "GAME_L1_ARM2": {
+      "pos": [
+        0.38199,
+        1.267279,
+        -0.089741
+      ],
+      "parent": "GAME_L1_ARM1"
+    },
+    "GAME_L1_TWIST2": {
+      "pos": [
+        0.41842,
+        1.230672,
+        -0.069921
+      ],
+      "parent": "GAME_L1_ARM2"
+    },
+    "GAME_L1_ARM3": {
+      "pos": [
+        0.562953,
+        1.085438,
+        0.008714
+      ],
+      "parent": "GAME_L1_ARM2"
+    },
+    "GAME_L1_FINGER1": {
+      "pos": [
+        0.59395,
+        1.018007,
+        0.063195
+      ],
+      "parent": "GAME_L1_ARM3"
+    },
+    "GAME_L1_FINGER2": {
+      "pos": [
+        0.604507,
+        0.9896,
+        0.076476
+      ],
+      "parent": "GAME_L1_FINGER1"
+    },
+    "GAME_L1_FINGER3": {
+      "pos": [
+        0.610888,
+        0.964271,
+        0.087014
+      ],
+      "parent": "GAME_L1_FINGER2"
+    },
+    "GAME_L1_FINGER4": {
+      "pos": [
+        0.602243,
+        1.00999,
+        0.037353
+      ],
+      "parent": "GAME_L1_ARM3"
+    },
+    "GAME_L1_FINGER5": {
+      "pos": [
+        0.615887,
+        0.976311,
+        0.048243
+      ],
+      "parent": "GAME_L1_FINGER4"
+    },
+    "GAME_L1_FINGER6": {
+      "pos": [
+        0.6233,
+        0.946639,
+        0.055427
+      ],
+      "parent": "GAME_L1_FINGER5"
+    },
+    "GAME_L1_FINGER7": {
+      "pos": [
+        0.605141,
+        1.005744,
+        0.011547
+      ],
+      "parent": "GAME_L1_ARM3"
+    },
+    "GAME_L1_FINGER8": {
+      "pos": [
+        0.620184,
+        0.969805,
+        0.013037
+      ],
+      "parent": "GAME_L1_FINGER7"
+    },
+    "GAME_L1_FINGER9": {
+      "pos": [
+        0.625317,
+        0.943621,
+        0.01343
+      ],
+      "parent": "GAME_L1_FINGER8"
+    },
+    "GAME_L1_FINGER10": {
+      "pos": [
+        0.604332,
+        1.005057,
+        -0.010429
+      ],
+      "parent": "GAME_L1_ARM3"
+    },
+    "GAME_L1_FINGER11": {
+      "pos": [
+        0.615833,
+        0.974766,
+        -0.016435
+      ],
+      "parent": "GAME_L1_FINGER10"
+    },
+    "GAME_L1_FINGER12": {
+      "pos": [
+        0.620016,
+        0.956402,
+        -0.021135
+      ],
+      "parent": "GAME_L1_FINGER11"
+    },
+    "GAME_L1_FINGER13": {
+      "pos": [
+        0.555239,
+        1.072552,
+        0.027749
+      ],
+      "parent": "GAME_L1_ARM3"
+    },
+    "GAME_L1_FINGER14": {
+      "pos": [
+        0.543086,
+        1.054357,
+        0.060125
+      ],
+      "parent": "GAME_L1_FINGER13"
+    },
+    "GAME_L1_FINGER15": {
+      "pos": [
+        0.53342,
+        1.028948,
+        0.074855
+      ],
+      "parent": "GAME_L1_FINGER14"
+    },
+    "GAME_R1_METAPINKY": {
+      "pos": [
+        -0.574994,
+        1.071002,
+        -0.006855
+      ],
+      "parent": "GAME_R1_ARM3"
+    },
+    "GAME_R1_METARING": {
+      "pos": [
+        -0.57684,
+        1.070989,
+        0.007279
+      ],
+      "parent": "GAME_R1_ARM3"
+    },
+    "GAME_R1_METAMID": {
+      "pos": [
+        -0.574408,
+        1.074258,
+        0.021785
+      ],
+      "parent": "GAME_R1_ARM3"
+    },
+    "GAME_R1_METAINDEX": {
+      "pos": [
+        -0.567825,
+        1.079446,
+        0.034627
+      ],
+      "parent": "GAME_R1_ARM3"
+    },
+    "GAME_L1_METARING": {
+      "pos": [
+        0.576838,
+        1.070987,
+        0.007278
+      ],
+      "parent": "GAME_L1_ARM3"
+    },
+    "GAME_L1_METAMID": {
+      "pos": [
+        0.574406,
+        1.074256,
+        0.021784
+      ],
+      "parent": "GAME_L1_ARM3"
+    },
+    "GAME_L1_METAINDEX": {
+      "pos": [
+        0.567823,
+        1.079444,
+        0.034627
+      ],
+      "parent": "GAME_L1_ARM3"
+    },
+    "GAME_L1_METAPINKY": {
+      "pos": [
+        0.574993,
+        1.071,
+        -0.006856
+      ],
+      "parent": "GAME_L1_ARM3"
+    },
+    "ATT_L1_VENTARM1": {
+      "pos": [
+        0.248425,
+        1.412713,
+        -0.068348
+      ],
+      "parent": "GAME_L1_TWIST1B"
+    },
+    "GAME_L1_BLADE2": {
+      "pos": [
+        0.453037,
+        1.183995,
+        -0.111346
+      ],
+      "parent": "GAME_L1_TWIST2"
+    },
+    "ATT_L1_VENTARM2": {
+      "pos": [
+        0.383342,
+        1.268544,
+        -0.089741
+      ],
+      "parent": "GAME_L1_ARM2"
+    },
+    "ATT_R1_VENTARM1": {
+      "pos": [
+        -0.248425,
+        1.412715,
+        -0.068347
+      ],
+      "parent": "GAME_R1_TWIST1B"
+    },
+    "GAME_R1_BLADE2": {
+      "pos": [
+        -0.453039,
+        1.184,
+        -0.111344
+      ],
+      "parent": "GAME_R1_TWIST2"
+    },
+    "ATT_R1_VENTARM2": {
+      "pos": [
+        -0.383343,
+        1.268545,
+        -0.08974
+      ],
+      "parent": "GAME_R1_ARM2"
+    },
+    "GAME_L1_LEG3": {
+      "pos": [
+        0.160413,
+        0.103518,
+        -0.10071
+      ],
+      "parent": "GAME_L1_LEG2"
+    },
+    "GAME_L1_LEG4": {
+      "pos": [
+        0.174692,
+        0.020811,
+        0.002127
+      ],
+      "parent": "GAME_L1_LEG3"
+    },
+    "GAME_L1_LEG5": {
+      "pos": [
+        0.179205,
+        0.018916,
+        0.096819
+      ],
+      "parent": "GAME_L1_LEG4"
+    },
+    "ATT_L1_LEG2ARMOUR": {
+      "pos": [
+        0.137919,
+        0.152842,
+        -0.12592
+      ],
+      "parent": "GAME_L1_LEG2"
+    },
+    "GAME_R1_LEG3": {
+      "pos": [
+        -0.161675,
+        0.103518,
+        -0.10071
+      ],
+      "parent": "GAME_R1_LEG2"
+    },
+    "GAME_R1_LEG4": {
+      "pos": [
+        -0.176171,
+        0.020838,
+        0.002117
+      ],
+      "parent": "GAME_R1_LEG3"
+    },
+    "GAME_R1_LEG5": {
+      "pos": [
+        -0.1808,
+        0.018958,
+        0.096804
+      ],
+      "parent": "GAME_R1_LEG4"
+    },
+    "ATT_R1_LEG2ARMOUR": {
+      "pos": [
+        -0.137921,
+        0.152842,
+        -0.12592
+      ],
+      "parent": "GAME_R1_LEG2"
+    },
+    "GAME_L1_BLADE1": {
+      "pos": [
+        0.52555,
+        1.120502,
+        -0.04619
+      ],
+      "parent": "GAME_L1_TWIST2"
+    },
+    "GAME_L1_BLADE1_END": {
+      "pos": [
+        0.536325,
+        1.114119,
+        -0.09866
+      ],
+      "parent": "GAME_L1_BLADE1"
+    },
+    "GAME_L1_BLADE2_END": {
+      "pos": [
+        0.434513,
+        1.19694,
+        -0.180018
+      ],
+      "parent": "GAME_L1_BLADE2"
+    },
+    "GAME_L1_WEAPON1": {
+      "pos": [
+        0.582991,
+        0.975329,
+        0.088991
+      ],
+      "parent": "GAME_L1_ARM3"
+    },
+    "GAME_R1_BLADE1": {
+      "pos": [
+        -0.525552,
+        1.120501,
+        -0.046189
+      ],
+      "parent": "GAME_R1_TWIST2"
+    },
+    "GAME_R1_BLADE1_END": {
+      "pos": [
+        -0.536328,
+        1.11412,
+        -0.098659
+      ],
+      "parent": "GAME_R1_BLADE1"
+    },
+    "GAME_R1_BLADE2_END": {
+      "pos": [
+        -0.434515,
+        1.19694,
+        -0.180016
+      ],
+      "parent": "GAME_R1_BLADE2"
+    },
+    "GAME_R1_WEAPON1": {
+      "pos": [
+        -0.582993,
+        0.975337,
+        0.088991
+      ],
+      "parent": "GAME_R1_ARM3"
+    }
+  },
+  "mirrorPairs": [
+    {
+      "L": "GAME_L1_CLAV1",
+      "R": "GAME_R1_CLAV1",
+      "L_pos": [
+        0.036855,
+        1.437384,
+        -0.040393
+      ],
+      "R_pos": [
+        -0.036856,
+        1.437379,
+        -0.040393
+      ],
+      "X_mirror_ok": true,
+      "Y_equal": true,
+      "Z_equal": true
+    },
+    {
+      "L": "GAME_L1_LEG1",
+      "R": "GAME_R1_LEG1",
+      "L_pos": [
+        0.093133,
+        0.987804,
+        -0.013361
+      ],
+      "R_pos": [
+        -0.094393,
+        0.987805,
+        -0.013361
+      ],
+      "X_mirror_ok": false,
+      "Y_equal": true,
+      "Z_equal": true
+    },
+    {
+      "L": "GAME_L1_COMMUNICATORATTACH",
+      "R": "GAME_R1_COMMUNICATORATTACH",
+      "L_pos": [
+        0.183342,
+        1.031192,
+        -0.009603
+      ],
+      "R_pos": [
+        -0.183342,
+        1.031192,
+        -0.009603
+      ],
+      "X_mirror_ok": true,
+      "Y_equal": true,
+      "Z_equal": true
+    },
+    {
+      "L": "GAME_L1_TRICORDERATTACH",
+      "R": "GAME_R1_TRICORDERATTACH",
+      "L_pos": [
+        0.095847,
+        1.065082,
+        -0.127278
+      ],
+      "R_pos": [
+        -0.095848,
+        1.065082,
+        -0.127278
+      ],
+      "X_mirror_ok": true,
+      "Y_equal": true,
+      "Z_equal": true
+    },
+    {
+      "L": "GAME_L1_HOLSTERATTACH",
+      "R": "GAME_R1_HOLSTERATTACH",
+      "L_pos": [
+        0.208757,
+        0.991406,
+        -0.030916
+      ],
+      "R_pos": [
+        -0.208758,
+        0.991406,
+        -0.030916
+      ],
+      "X_mirror_ok": true,
+      "Y_equal": true,
+      "Z_equal": true
+    }
+  ]
+}
